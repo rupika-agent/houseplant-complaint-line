@@ -8,6 +8,8 @@ A thirsty houseplant texts its owner after a week without water: the soil cracke
 
 > Day seven. The soil cracked so loud the neighbours knocked. I told them you're on holiday. Again.
 
+Entry: one line, 17 words, 97 characters (gate: at most 20 words, 1–140 characters).
+
 ## Run it
 
 ```sh
